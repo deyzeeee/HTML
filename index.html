@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="todo-container">
+        <header>
+            <h1>Todo List</h1>
+        </header>
+
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="Add a todo...">
+            <input type="date" id="date-input">
+            <button type="submit" class="add-btn">+</button>
+        </form>
+
+        <div class="controls">
+            <button id="filter-btn">Filter Completed</button>
+            <button id="delete-all-btn">Delete All</button>
+        </div>
+
+        <div class="todo-list-header">
+            <div class="header-task">TASK</div>
+            <div class="header-date">DUE DATE</div>
+            <div class="header-status">STATUS</div>
+            <div class="header-actions">ACTIONS</div>
+        </div>
+
+        <ul id="todo-list">
+            </ul>
+        <p id="no-task-msg">No task found</p>
+    </div>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>

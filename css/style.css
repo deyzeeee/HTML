@@ -1,0 +1,204 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main Container */
+.todo-container {
+    width: 100%;
+    max-width: 650px;
+    background-color: #16213e;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #00bfff;
+    font-weight: 700;
+}
+
+/* Form Styling */
+#todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#todo-form input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 2px solid #0f3460;
+    border-radius: 8px;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-size: 16px;
+}
+
+#todo-form input::placeholder {
+    color: #9a9a9a;
+}
+
+#todo-form input:focus {
+    outline: none;
+    border-color: #00bfff;
+}
+
+.add-btn {
+    padding: 0 18px;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: #00bfff;
+    color: #16213e;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-btn:hover {
+    background-color: #00a8e0;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.controls button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+#filter-btn {
+    background-color: #e94560;
+    color: white;
+}
+#filter-btn:hover {
+    background-color: #d03d56;
+}
+#filter-btn.active {
+    background-color: #53a653;
+}
+
+
+#delete-all-btn {
+    background-color: #e94560;
+    color: white;
+}
+
+#delete-all-btn:hover {
+    background-color: #d03d56;
+}
+
+/* List Header */
+.todo-list-header {
+    display: grid;
+    grid-template-columns: 3fr 1.5fr 1fr 1fr;
+    gap: 10px;
+    padding: 10px 15px;
+    margin-bottom: 5px;
+    color: #9a9a9a;
+    font-weight: 500;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Todo List & Items */
+#todo-list {
+    list-style: none;
+}
+
+.todo-item {
+    display: grid;
+    grid-template-columns: 3fr 1.5fr 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+    background-color: #1a1a2e;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.todo-item.completed .task-text {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.task-text {
+    word-break: break-all;
+    text-align: left;
+}
+
+.task-date {
+    font-size: 14px;
+    color: #9a9a9a;
+    text-align: center;
+}
+
+.task-status, .task-actions {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.status-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+.status-btn.complete {
+    background-color: #28a745;
+    color: white;
+}
+.status-btn.incomplete {
+    background-color: #e94560;
+    color: white;
+}
+
+.delete-item-btn {
+    background-color: transparent;
+    border: none;
+    color: #e94560;
+    font-size: 20px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.delete-item-btn:hover {
+    color: #d03d56;
+}
+
+/* No Task Message */
+#no-task-msg {
+    text-align: center;
+    color: #9a9a9a;
+    padding: 20px;
+    display: none; /* Initially hidden */
+}
